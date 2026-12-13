@@ -19,5 +19,6 @@ A clean, responsive, and offline native Android calculator application developed
 * `activity_main.xml` – Responsive two-zone user interface (Display zone and Keypad grid).
 * `colors.xml` – Custom color palette and UI styling resources.
 
-## Documentation
+<img width="297" height="445" alt="Mobile App" src="https://github.com/user-attachments/assets/02425062-71b7-430c-97a8-dbfdc3cd893b" />
+
 Full system design, architecture overview, and UI demonstration details are available in the attached project report (`MyCalculator_Project_Documentation.pdf`) in this repository.
