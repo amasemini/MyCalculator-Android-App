@@ -1,4 +1,5 @@
-# MyCalculator-Android-App
+# MyCalculator - Offline Android Application
+
 A clean, responsive, and offline native Android calculator application developed using **Kotlin** and **XML Layouts** in Android Studio. Designed for everyday arithmetic, budgeting, and quick calculations with real-time expression evaluation.
 
 ## Key Features
@@ -19,6 +20,4 @@ A clean, responsive, and offline native Android calculator application developed
 * `activity_main.xml` – Responsive two-zone user interface (Display zone and Keypad grid).
 * `colors.xml` – Custom color palette and UI styling resources.
 
-<img width="297" height="445" alt="Mobile App" src="https://github.com/user-attachments/assets/02425062-71b7-430c-97a8-dbfdc3cd893b" />
-
-Full system design, architecture overview, and UI demonstration details are available in the attached project report (`MyCalculator_Project_Documentation.pdf`) in this repository.
+<img width="297" height="445" alt="Mobile App" src="https://github.com/user-attachments/assets/76f3e397-5e70-4413-8850-59ca9e544bef" />
